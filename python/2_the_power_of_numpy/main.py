@@ -104,3 +104,9 @@ print(nums_dbl)
 # Replace the third column of nums
 nums[:, 2] = nums[:, 2] + 1
 print(nums)
+
+
+# Create a list of arrival times
+arrival_times = [*range(10, 51, 10)]
+
+print(arrival_times)
